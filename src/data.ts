@@ -3,18 +3,20 @@
 // Photos are referenced by key; the files themselves live in src/lib/images.ts.
 import type { PhotoKey } from './lib/images'
 
+Cfare ndryshojne keto
+
 export const BRAND = {
-  name: 'Llazarko Tours',
-  fullName: 'Llazarko Tours',
-  tagline: 'Discover Albania through unforgettable journeys',
-  email: 'contact@llazarkotours.com',
-  phone: '+355 XX XXX XXXX',
-  phoneHref: '+355XXXXXXXXX',
-  address: 'Tirana, Albania',
-  hours: 'Monday to Saturday, 09:00 to 18:00',
-  licence: '',
+  name: 'Sandline',
+  fullName: 'Sandline Journeys',
+  tagline: 'Small-group and private journeys through Egypt',
+  email: 'hello@sandlinejourneys.com',
+  phone: '+20 2 2736 4410',
+  phoneHref: '+20227364410',
+  address: '14 Shagaret El Dor Street, Zamalek, Cairo',
+  hours: 'Sun to Thu, 9:00 to 18:00 Cairo time',
+  licence: 'Licensed tour operator, Egyptian Ministry of Tourism no. 3412 (fictional)',
   social: [
-    { label: 'Instagram', href: 'https://instagram.com/llazarkotours' },
+    { label: 'Instagram', href: 'https://instagram.com/' },
     { label: 'Facebook', href: 'https://facebook.com/' },
     { label: 'LinkedIn', href: 'https://linkedin.com/' },
   ],
