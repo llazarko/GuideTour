@@ -3,8 +3,6 @@
 // Photos are referenced by key; the files themselves live in src/lib/images.ts.
 import type { PhotoKey } from './lib/images'
 
-Cfare ndryshojne keto
-
 export const BRAND = {
   name: 'Sandline',
   fullName: 'Sandline Journeys',
