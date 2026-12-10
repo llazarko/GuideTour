@@ -4,17 +4,17 @@
 import type { PhotoKey } from './lib/images'
 
 export const BRAND = {
-  name: 'Sandline',
-  fullName: 'Sandline Journeys',
-  tagline: 'Small-group and private journeys through Egypt',
-  email: 'hello@sandlinejourneys.com',
-  phone: '+20 2 2736 4410',
-  phoneHref: '+20227364410',
-  address: '14 Shagaret El Dor Street, Zamalek, Cairo',
-  hours: 'Sun to Thu, 9:00 to 18:00 Cairo time',
-  licence: 'Licensed tour operator, Egyptian Ministry of Tourism no. 3412 (fictional)',
+  name: 'Llazarko Tours',
+  fullName: 'Llazarko Tours',
+  tagline: 'Discover Albania through unforgettable journeys',
+  email: 'contact@llazarkotours.com',
+  phone: '+355 XX XXX XXXX',
+  phoneHref: '+355XXXXXXXXX',
+  address: 'Tirana, Albania',
+  hours: 'Monday to Saturday, 09:00 to 18:00',
+  licence: '',
   social: [
-    { label: 'Instagram', href: 'https://instagram.com/' },
+    { label: 'Instagram', href: 'https://instagram.com/llazarkotours' },
     { label: 'Facebook', href: 'https://facebook.com/' },
     { label: 'LinkedIn', href: 'https://linkedin.com/' },
   ],
