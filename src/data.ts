@@ -32,7 +32,7 @@ export const NAV = [
 // Home page copy
 
 export const HOME = {
-  heroWord: 'EGYPT',
+  heroWord: 'ALBANIA',
   heroTitle: 'Small-group journeys through Egypt',
   heroLine: 'Pyramids at first light, the Nile under sail, temples after the crowds leave. Every route planned by people who live here.',
   stats: [
@@ -41,10 +41,10 @@ export const HOME = {
     { value: '5k+', label: 'Hotel Stays Arranged' },
   ],
   discover: {
-    eyebrow: 'Timeless history',
-    title: 'Discover Egypt with Us',
-    body: 'Five thousand years of history, one unhurried route. Our Egyptologist guides take you from the Giza plateau to the quiet temples of Nubia, at the hours when the light is best and the coaches have gone.',
-  },
+    eyebrow: 'Explore Albania',
+    title: 'Discover Albania with Us',
+    body: 'From the crystal-clear waters of the Albanian Riviera to the timeless villages of the mountains, discover a country full of history, culture and unforgettable landscapes. Explore Albania through authentic experiences and carefully designed journeys.',
+ },
   statement: {
     lead: 'Explore the Pyramids, cruise the Nile, and uncover ancient wonders with our expertly curated travel packages.',
     tail: 'Book your dream trip today!',
