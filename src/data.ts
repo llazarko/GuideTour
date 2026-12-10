@@ -22,9 +22,9 @@ export const BRAND = {
 
 export const NAV = [
   { label: 'Home', to: '/' },
-  { label: 'Destination', to: '/destinations', menu: true },
+  { label: 'Destinations', to: '/destinations', menu: true },
   { label: 'Tours', to: '/tours' },
-  { label: 'Review', to: '/reviews' },
+  { label: 'Reviews', to: '/reviews' },
   { label: 'Contact', to: '/contact' },
 ] as const
 

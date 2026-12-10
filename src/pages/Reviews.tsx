@@ -139,7 +139,7 @@ export function Reviews() {
               </div>
             </div>
           </div>
-          <p className="text-[14px] text-body" aria-live="polite"><span className="font-semibold text-ink">{list.length}</span> reviews shown</p>
+          <p className="text-[14px] text-body" aria-live="polite"><span className="font-semibold text-ink">{list.length}</span> {list.length === 1 ? 'review' : 'reviews'} shown</p>
           {list.length ? (
             <>
               <div className="grid gap-5 md:grid-cols-2">

@@ -44,7 +44,7 @@ function DestinationMenu() {
         onClick={() => setOpen((o) => !o)}
         className={cx('inline-flex h-10 items-center gap-1 rounded-full px-4 text-[13px] font-medium text-white transition-colors hov:bg-white/15 on-dark', (active || open) && 'bg-white/15')}
       >
-        Destination
+        Destinations
         <ChevronDown className={cx('size-3.5 transition-transform', open && 'rotate-180')} aria-hidden />
       </button>
       <AnimatePresence>
@@ -118,7 +118,7 @@ export function Nav() {
       </div>
       <Modal open={menu} onClose={() => setMenu(false)} title="Menu" side>
         <nav aria-label="Mobile" className="flex flex-col">
-          {[...NAV.map((n) => ({ label: n.label === 'Destination' ? 'Destinations' : n.label, to: n.to })), { label: 'My trips', to: '/trips' }].map((n) => (
+          {[...NAV.map((n) => ({ label: n.label, to: n.to })), { label: 'My trips', to: '/trips' }].map((n) => (
             <NavLink key={n.to} to={n.to} end={n.to === '/'} className={({ isActive }) => cx('flex min-h-12 items-center border-b border-line text-[17px] font-medium text-ink', isActive && 'text-brand')}>
               {n.label}
             </NavLink>

@@ -114,7 +114,7 @@ export function Tours() {
         <div className="mt-8 flex items-center justify-between gap-4">
           <p className="text-[14px] text-body" aria-live="polite">
             <span className="font-semibold text-ink">{list.length}</span> {list.length === 1 ? 'tour' : 'tours'}
-            {filtered && ' match your filters'}
+            {filtered && (list.length === 1 ? ' matches your filters' : ' match your filters')}
           </p>
           {filtered && (
             <Button variant="ghost" size="sm" onClick={clear} icon={<X className="size-4" aria-hidden />}>Clear filters</Button>
