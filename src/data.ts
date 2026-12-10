@@ -4,8 +4,8 @@
 import type { PhotoKey } from './lib/images'
 
 export const BRAND = {
-  name: 'Sandline',
-  fullName: 'Sandline Journeys',
+  name: 'Llazarko Tours',
+  fullName: 'Llazarko Tours',
   tagline: 'Small-group and private journeys through Egypt',
   email: 'hello@sandlinejourneys.com',
   phone: '+20 2 2736 4410',
