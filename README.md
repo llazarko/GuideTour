@@ -8,6 +8,22 @@ real operator ships: tour finder, tour detail with live departures, a
 three-step booking request, destinations with a month-by-month season chart,
 reviews you can add to, contact with FAQ, and My trips.
 
+## A plain HTML/CSS/JS version
+
+`site/` holds the same website with no build step and no framework: plain HTML,
+CSS and JavaScript files you can open or upload anywhere. It keeps the same
+pages, design and data, but every form saves to the browser instead of posting
+to the Worker, and departure dates are calculated in the page.
+
+```sh
+cd site && python3 -m http.server 8080   # or just open site/index.html
+```
+
+Pages are `index.html`, `tours.html`, `tour.html?slug=…`, `book.html?slug=…`,
+`destinations.html`, `destination.html?slug=…`, `reviews.html`, `contact.html`,
+`trips.html`, `styleguide.html` and `404.html`. All copy and seed data is in
+`site/assets/js/data.js`; styles are in `site/assets/css/`.
+
 ## Run it
 
 ```sh
