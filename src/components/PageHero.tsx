@@ -57,7 +57,7 @@ export function PageHero({
           </nav>
         )}
         {eyebrow && <p className="eyebrow text-white">{eyebrow}</p>}
-        <h1 className="display max-w-4xl text-[clamp(2rem,1.1rem+3vw,4rem)] text-white">
+        <h1 className="display max-w-4xl !text-5xl sm:!text-6xl lg:!text-7xl text-white">
           {title}
         </h1>
         {lead && <p className="max-w-xl text-[15px] leading-relaxed text-white">{lead}</p>}
